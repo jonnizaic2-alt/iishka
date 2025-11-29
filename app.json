@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "PhotoAI",
+    "slug": "photoai",
+    "version": "1.0.0",
+    "sdkVersion": "48.0.0",
+    "platforms": ["android"],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#ffffff" },
+    "updates": { "fallbackToCacheTimeout": 0 },
+    "assetBundlePatterns": ["**/*"],
+    "android": { "package": "com.yourname.photoai" }
+  }
+}
